@@ -4,6 +4,8 @@
 
 [Как я писал тренер на Qt](https://bakineugene.github.io/blog/2025-10-18-Cpp/) · [Как устроено переключение упражнений](SITE.md)
 
+![Yogapp показывает позу, внизу окна — стрелки для смены упражнения](https://bakineugene.github.io/blog/2025-10-18-Cpp/images/photo_39@18-10-2025_23-36-43.jpg)
+
 ## Сборка и запуск в Ubuntu 24.04
 
 Понадобятся компилятор C++20, qmake 6, Qt Widgets и Qt Multimedia.
